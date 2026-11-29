@@ -13,7 +13,7 @@
 ## Репозиторий и файлы
 
 - GitHub: https://github.com/mx122333/prestige-driving-school — отдельный репозиторий проекта «Престиж». Общие инструкции: https://github.com/mx122333/landing-designs/blob/main/AGENT-SESSION.md. История до переноса сохранена в ветке redesign-prestige репозитория landing-designs.
-- GitHub Pages для отдельного репозитория «Престиж» ещё не настроен. Существующая публикация landing-designs относится к общему репозиторию.
+- GitHub Pages настроен из корня ветки `redesign-prestige`: https://mx122333.github.io/prestige-driving-school/ . Публикуется предварительный макет; статус сборки и доступность следует проверять. Существующая публикация landing-designs относится к общему репозиторию.
 - Рабочая ветка проекта — `redesign-prestige` в отдельном репозитории; проверяйте её состояние перед изменениями. Не выполнять force-push в main. Пользователь запросил атомарные осмысленные коммиты между фазами.
 - Папка локальных референсов: `C:\Users\User\Desktop\Site References`. Первый концепт шапки и hero: `C:\Users\User\Desktop\Site References\prestige-reference.html`. Файл создан и прочитан, но визуально в браузере не проверен; пользователь ещё не подтвердил дизайн.
 - GitHub CLI установлен и ранее был авторизован как `mx122333`. Ранее `git` не находился в PATH; не считайте это актуальным без проверки.
