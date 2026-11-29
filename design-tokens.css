@@ -1,0 +1,14 @@
+:root {
+  --paper: #f7f5ee;
+  --ink: #20261e;
+  --forest: #3f5c43;
+  --sage: #6f8560;
+  --amber: #d9ae3d;
+  --honey: #f0d275;
+  --graphite: #171c15;
+  --text-dark: #ecefe6;
+  --glass: #f7f5ee;
+  --radius: 22px;
+  --shadow: 0 18px 48px rgba(32, 38, 30, .12), 0 3px 10px rgba(32, 38, 30, .06);
+  --body-font: system-ui, sans-serif;
+}
