@@ -28,6 +28,14 @@ section[aria-labelledby="photos-title"] img { width:100%; aspect-ratio:2/1; obje
 .advantages li { border:1px solid #f8faf1; border-radius:18px; padding:1.3rem; background:#edf1e5; }
 .site-footer { background:#263b2c; color:#eff2e9; padding:2.5rem; border-radius:24px 24px 0 0; }
 @media(max-width:700px) { .story-grid,.advantages { grid-template-columns:1fr; } section[aria-labelledby="photos-title"] p { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  .button, .phone { transition: transform 180ms ease-out; }
+  .button:hover, .phone:hover { transform: translateY(-2px); }
+  @supports (animation-timeline: view()) {
+    @keyframes appear { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    .editorial img, section[aria-labelledby="photos-title"] img { animation: appear linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+  }
+}
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; animation:none!important; } }
 </style>
 </head>
